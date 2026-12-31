@@ -5,3 +5,6 @@ All solved problems organized by pattern/category.
 
 ## Sliding Window
 - [Minimum Size Subarray Sum](./LeetCode/Medium/Minimum%20Size%20Subarray%20Sum) - *Medium*
+
+## Uncategorized
+- [Two Sum II - Input Array Is Sorted](./LeetCode/Medium/Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) - *Medium*
