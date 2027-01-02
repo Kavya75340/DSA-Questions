@@ -12,3 +12,6 @@ All solved problems organized by pattern/category.
 
 ## String
 - [Valid Anagram](./LeetCode/Easy/Valid%20Anagram) - *Easy*
+
+## Arrays & Hashing
+- [Merge Sorted Array](./LeetCode/Easy/Merge%20Sorted%20Array) - *Easy*
